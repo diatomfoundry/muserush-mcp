@@ -1,0 +1,37 @@
+{
+  "name": "@diatomfoundry/muserush-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public MCP metadata and client connection configs for the MuseRush hosted remote Streamable HTTP MCP server (https://www.muserush.net/mcp). Contains no backend source code.",
+  "mcpName": "net.muserush/muserush",
+  "homepage": "https://www.muserush.net/agent/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/diatomfoundry/muserush-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/diatomfoundry/muserush-mcp/issues",
+    "email": "support@muserush.net"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "streamable-http",
+    "remote-mcp",
+    "oauth2",
+    "creative-contests",
+    "ai-tools",
+    "commercial-rights",
+    "mock-jury",
+    "muserush"
+  ],
+  "muserush": {
+    "transport": "streamable-http",
+    "endpoint": "https://www.muserush.net/mcp",
+    "serverCard": "https://www.muserush.net/.well-known/mcp/server-card.json",
+    "readOnly": true,
+    "toolCount": 21,
+    "stdioBridge": "npx -y mcp-remote https://www.muserush.net/mcp"
+  }
+}

@@ -1,0 +1,15 @@
+# Smithery remote MCP metadata for MuseRush (externally hosted Streamable HTTP server).
+# No local container build is required; clients connect directly to https://www.muserush.net/mcp
+# using OAuth 2.1 + PKCE (auto-discovered via /.well-known/oauth-protected-resource/mcp)
+# or an optional Bearer API key from https://www.muserush.net/account/.
+startCommand:
+  type: http
+  url: https://www.muserush.net/mcp
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        title: MuseRush API Key (Optional if using OAuth 2.1)
+        description: Optional Bearer API key from https://www.muserush.net/account/ (free 60 calls/month, no card required). Leave empty when authenticating with OAuth 2.1 PKCE.
+  exampleConfig: {}

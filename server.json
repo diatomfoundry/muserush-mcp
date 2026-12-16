@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.muserush/muserush",
+  "title": "MuseRush — AI Creative Specialist",
+  "description": "Verified creative contests, AI-use policies, AI tool pricing & rights, daily radar, and mock jury.",
+  "websiteUrl": "https://www.muserush.net/agent/",
+  "repository": {
+    "url": "https://github.com/diatomfoundry/muserush-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://www.muserush.net/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://www.muserush.net/icons/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://www.muserush.net/icons/app-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.muserush.net/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "toolCount": 21,
+      "readOnly": true,
+      "auth": ["oauth2.1-pkce-s256", "bearer"],
+      "languages": ["en", "zh-CN", "fr", "es", "ru", "ar"],
+      "pricing": "free-60-calls-per-month-pro-9.90-usd"
+    }
+  }
+}
